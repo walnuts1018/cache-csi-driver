@@ -32,7 +32,7 @@ RUN --mount=type=bind,source=.,target=. \
     -o /out/cache-csi-node \
     ./cmd/cache-csi-node
 
-FROM docker.io/library/debian:trixie-slim
+FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 
 ARG VERSION=dev
 ARG REVISION=unknown
